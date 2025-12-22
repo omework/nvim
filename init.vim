@@ -38,7 +38,7 @@ set clipboard=unnamedplus
 set hidden
 
 " Leader
-let mapleader = \
+let mapleader = "\\"
 set timeoutlen=200
 " ==============================
 "  SHORTCUTS PRINCIPAUX
