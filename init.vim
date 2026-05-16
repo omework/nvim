@@ -12,9 +12,13 @@ filetype plugin indent on
 set number
 set relativenumber
 set cursorline
+set cursorlineopt=number
 set termguicolors
 set scrolloff=5
 set wrap          " mets 'set nowrap' si tu préfères sans wrap
+
+" Avoid terminal colorschemes painting the whole current row and hiding text.
+highlight CursorLine cterm=NONE ctermbg=NONE ctermfg=NONE gui=NONE guibg=NONE guifg=NONE
 
 " Curseur : bloc en normal, barre en insert
 set guicursor=n-v-c:block,i-ci:ver25,r-cr:hor20
@@ -38,7 +42,7 @@ set clipboard=unnamedplus
 set hidden
 
 " Leader
-let mapleader = "\\"
+let mapleader = '\'
 set timeoutlen=200
 " ==============================
 "  SHORTCUTS PRINCIPAUX
