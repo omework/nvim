@@ -53,7 +53,7 @@ nnoremap <leader>w :w<CR>
 inoremap <leader>w <Esc>:w<CR>a
 
 " --- Terminal : Ctrl + t ouvre un terminal en bas ---
-nnoremap <C-t> :belowright split \| terminal<CR>
+nnoremap <C-t> :belowright split \| resize 15 \| terminal<CR>
 
 " ESC dans le terminal → retour en normal
 tnoremap <Esc> <C-\><C-n>
@@ -146,3 +146,5 @@ inoremap <C-w> <Esc>:w<CR>a
 
 nnoremap <C-x> :Ex<CR>
 inoremap <C-x> <Esc>:Ex<CR>
+
+source ~/.vim/shared.vim
