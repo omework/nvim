@@ -38,9 +38,11 @@ inoremap <leader>w <Esc>:w<CR>a
 " Quitter
 nnoremap <C-q> :if &buftype ==# 'terminal' <Bar> bdelete! <Bar> else <Bar> quit <Bar> endif<CR>
 
-" Undo / Redo
-nnoremap <C-u> u
-inoremap <C-u> <Esc>ua
+" Undo / Redo : Ctrl+z annule, Ctrl+y retablit.
+silent! nunmap <C-u>
+silent! iunmap <C-u>
+nnoremap <C-z> u
+inoremap <C-z> <Esc>ua
 nnoremap <C-y> <C-r>
 inoremap <C-y> <Esc><C-r>a
 
@@ -102,7 +104,7 @@ tnoremap <C-x> <C-\><C-n>:hide<CR>:Ex<CR>
 " Vim : accepter les codes Ctrl classiques avec modifyOtherKeys actif.
 if !has('nvim')
     for s:mode in ['n', 'i', 't']
-        for s:key in ['q', 'x', 's']
+        for s:key in ['q', 'x', 's', 'z', 'y']
             let s:rhs = maparg('<C-' . s:key . '>', s:mode)
             if !empty(s:rhs)
                 execute s:mode . 'noremap ' . nr2char(char2nr(s:key) - 96) . ' ' . escape(s:rhs, '|')

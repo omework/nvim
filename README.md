@@ -41,7 +41,7 @@ Ouvrir ensuite `vim .` ou `nvim .`. Pour recharger une session existante, saisir
 
 `Ctrl+t` crée toujours un nouveau terminal : il ne réaffiche pas un terminal masqué. Pour retrouver un terminal masqué, utiliser `:ls`, puis `:buffer N` avec son numéro et `i` pour reprendre la saisie. La commande `exit` dans le shell permet de l’arrêter normalement.
 
-Vim dispose également de définitions pour les codes Ctrl classiques de `t`, `q`, `x` et `s`, afin que ces raccourcis fonctionnent lorsque `modifyOtherKeys` est détecté mais que le terminal transmet des codes classiques.
+Vim dispose également de définitions pour les codes Ctrl classiques de `t`, `q`, `x`, `s`, `z` et `y`, afin que ces raccourcis fonctionnent lorsque `modifyOtherKeys` est détecté mais que le terminal transmet des codes classiques.
 
 ## Recherche et lignes
 
@@ -53,3 +53,11 @@ En mode normal (`Échap`) :
 - `gg` / `G` : première / dernière ligne.
 
 Les numéros autour de la ligne courante sont relatifs. La recherche ignore la casse, sauf si la requête contient une majuscule.
+
+## Annuler et rétablir
+
+- `Ctrl+z` : annuler un changement, en mode normal ou insertion.
+- `Ctrl+y` : rétablir un changement annulé, en mode normal ou insertion.
+- `Ctrl+u` retrouve sa fonction native dans l’éditeur.
+
+Ces raccourcis concernent l’édition des fichiers ; dans le terminal intégré, `Ctrl+z` reste transmis au programme actif.

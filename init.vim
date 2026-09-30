@@ -72,9 +72,9 @@ nnoremap <C-q> :q<CR>
 "  Undo / Redo
 " ==============================
 
-" Ctrl + u = Undo
-nnoremap <C-u> u
-inoremap <C-u> <Esc>ua
+" Ctrl + z = Undo
+nnoremap <C-z> u
+inoremap <C-z> <Esc>ua
 
 " Ctrl + y = Redo
 nnoremap <C-y> <C-r>
